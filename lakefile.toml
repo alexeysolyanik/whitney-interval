@@ -1,0 +1,17 @@
+name = "whitney-interval"
+version = "0.1.0"
+defaultTargets = ["WhitneyWork"]
+# The sources are ordinary files, not modules of the new module system.
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+
+# Definitions of the modulus, of the best approximation and of the constants.
+[[require]]
+name = "whitney-lean"
+git = "https://github.com/alexeysolyanik/whitney-lean.git"
+rev = "11c6bae4a32bd548086ea5dc5f950afeab0c518d"
+
+[[lean_lib]]
+name = "WhitneyWork"

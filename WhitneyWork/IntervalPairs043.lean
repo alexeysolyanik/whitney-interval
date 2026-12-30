@@ -1,0 +1,36 @@
+import WhitneyLean
+import WhitneyWork.IntervalData
+namespace Whitney.Maximum.Lower
+set_option maxHeartbeats 0
+set_option maxRecDepth 20000
+theorem pair_391_391 : sample.region 391 391 441 := Data.interval sample 391 391 50 (by decide +kernel)
+theorem pair_392_392 : sample.region 392 392 441 := Data.interval sample 392 392 49 (by decide +kernel)
+theorem pair_393_393 : sample.region 393 393 440 := Data.interval sample 393 393 47 (by decide +kernel)
+theorem pair_394_394 : sample.region 394 394 438 := Data.interval sample 394 394 44 (by decide +kernel)
+theorem pair_395_395 : sample.region 395 395 437 := Data.interval sample 395 395 42 (by decide +kernel)
+theorem pair_396_396 : sample.region 396 396 436 := Data.interval sample 396 396 40 (by decide +kernel)
+theorem pair_397_397 : sample.region 397 397 435 := Data.interval sample 397 397 38 (by decide +kernel)
+theorem pair_398_398 : sample.region 398 398 435 := Data.interval sample 398 398 37 (by decide +kernel)
+theorem pair_399_399 : sample.region 399 399 435 := Data.interval sample 399 399 36 (by decide +kernel)
+theorem pair_400_400 : sample.region 400 400 435 := Data.interval sample 400 400 35 (by decide +kernel)
+theorem pair_401_401 : sample.region 401 401 435 := Data.interval sample 401 401 34 (by decide +kernel)
+theorem pair_402_402 : sample.region 402 402 434 := Data.interval sample 402 402 32 (by decide +kernel)
+theorem pair_403_403 : sample.region 403 403 434 := Data.interval sample 403 403 31 (by decide +kernel)
+theorem pair_404_404 : sample.region 404 404 434 := Data.interval sample 404 404 30 (by decide +kernel)
+theorem pair_405_405 : sample.region 405 405 434 := Data.interval sample 405 405 29 (by decide +kernel)
+theorem pair_406_406 : sample.region 406 406 433 := Data.interval sample 406 406 27 (by decide +kernel)
+theorem pair_407_407 : sample.region 407 407 431 := Data.interval sample 407 407 24 (by decide +kernel)
+theorem pair_408_408 : sample.region 408 408 430 := Data.interval sample 408 408 22 (by decide +kernel)
+theorem pair_409_409 : sample.region 409 409 427 := Data.interval sample 409 409 18 (by decide +kernel)
+theorem pair_410_410 : sample.region 410 410 427 := Data.interval sample 410 410 17 (by decide +kernel)
+theorem pair_411_411 : sample.region 411 411 427 := Data.interval sample 411 411 16 (by decide +kernel)
+theorem pair_412_412 : sample.region 412 412 425 := Data.interval sample 412 412 13 (by decide +kernel)
+theorem pair_413_413 : sample.region 413 413 424 := Data.interval sample 413 413 11 (by decide +kernel)
+theorem pair_414_414 : sample.region 414 414 423 := Data.interval sample 414 414 9 (by decide +kernel)
+theorem pair_415_415 : sample.region 415 415 423 := Data.interval sample 415 415 8 (by decide +kernel)
+theorem pair_416_416 : sample.region 416 416 423 := Data.interval sample 416 416 7 (by decide +kernel)
+theorem pair_417_417 : sample.region 417 417 421 := Data.interval sample 417 417 4 (by decide +kernel)
+theorem pair_418_418 : sample.region 418 418 421 := Data.interval sample 418 418 3 (by decide +kernel)
+theorem pair_419_419 : sample.region 419 419 421 := Data.interval sample 419 419 2 (by decide +kernel)
+theorem pair_420_420 : sample.region 420 420 421 := Data.interval sample 420 420 1 (by decide +kernel)
+end Whitney.Maximum.Lower
