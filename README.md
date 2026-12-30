@@ -80,7 +80,8 @@ proposals and checks every inequality itself. `native_decide` is not used.
 The mathematics is described in
 
 * A. Solyanik, *New bounds for the constants W_n in Whitney's inequality
-  E_{n-1}(f) ≤ W_n ω_n(f) with formal verification in Lean 4* (2026, in preparation).
+  E_{n-1}(f) ≤ W_n ω_n(f) with formal verification in Lean 4* Zenodo, 2026,
+  [doi:10.5281/zenodo.25814794](https://doi.org/10.5281/zenodo.25814794).
 
 The proof in the paper and the proof in Lean are not the same for `n ≥ 9`. The paper
 gives there `W_n ≤ 0.639` for `9 ≤ n ≤ 103`, `W_n ≤ 0.64205 + 0.08π²/n²` for
